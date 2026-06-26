@@ -11,7 +11,11 @@
 <p>
 A premium cinematic restaurant website concept inspired by luxury Italian dining, handcrafted cuisine, curated wine collections, private events, and elegant hospitality.
 </p>
-
+<p align="center">
+  <a href="https://picartweb.com/calibroso/">
+    <img src="preview.png" alt="Calibroso Preview" width="100%">
+  </a>
+</p>
 <p>
 <a href="https://picartweb.com/calibroso/"><strong>Live Demo</strong></a>
 •
@@ -358,6 +362,20 @@ Services include:
 * SaaS Platforms
 * Business Dashboards
 * Custom Web Applications
+
+## Screenshots
+
+### Homepage
+
+![Homepage](github/hero.png)
+
+### Menu
+
+![Menu](github/menu.png)
+
+### Mobile
+
+![Mobile](github/mobile.png) 
 
 ### Website
 
