@@ -1,106 +1,402 @@
+<div align="center">
+
+<a href="https://picartweb.com/projects">
+<img src="picartwebzi.png" width="120" alt="Picart Web">
+</a>
+
 # Calibroso
 
-Calibroso is a premium static website for an Italian dining and events concept in Zurich. It presents a cinematic restaurant experience with a compact searchable menu, wine and event promotion, reservation request form, contact section, and polished responsive layout.
+### Cinematic Italian Fine Dining Experience
 
-Live deployment target: `https://picartweb.com/calibroso/`
+<p>
+A premium cinematic restaurant website concept inspired by luxury Italian dining, handcrafted cuisine, curated wine collections, private events, and elegant hospitality.
+</p>
 
-## Features
+<p>
+<a href="https://picartweb.com/calibroso/"><strong>Live Demo</strong></a>
+•
+<a href="https://picartweb.com/projects">Portfolio</a>
+•
+<a href="https://github.com/PicartWeb/calibroso">GitHub</a>
+•
+<a href="mailto:info@picartweb.com">Contact</a>
+</p>
 
-- Cinematic hero with dark Italian restaurant atmosphere
-- Sticky glass navigation with mobile hamburger menu
-- Compact searchable menu with category filters
-- Curated CHF menu pricing
-- Chef recommended badges
-- Item detail modal with image, description, price, and reservation CTA
-- Wine room CTA
-- Events cards for private dinners and special nights
-- Reservation form with success state
-- Contact and embedded map section
-- Picart Web footer credit
-- SVG favicon and Apple touch icon
-- Scroll progress, reveal animations, and reduced-motion support
-- Responsive desktop, tablet, and mobile layouts
-- Apache `.htaccess` for shared-hosting deployment
+<p>
 
-## Menu Categories
+<img src="https://img.shields.io/badge/HTML-5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
 
-- Antipasti
-- Pasta
-- Pizza
-- Main Courses
-- Desserts
-- Wines
-- Champagne & Sparkling
-- Cocktails
-- Soft Drinks / Coffee
+<img src="https://img.shields.io/badge/CSS-3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
 
-## Tech Stack
+<img src="https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Font Awesome CDN
-- Google Fonts
-- Static Apache-compatible hosting
+<img src="https://img.shields.io/badge/Responsive-Mobile%20First-1B1B1B?style=for-the-badge">
 
-## Folder Structure
+<img src="https://img.shields.io/badge/Animations-Cinematic-D4AF37?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Restaurant-Italian%20Dining-7A1E1E?style=for-the-badge">
+
+</p>
+
+</div>
+
+---
+
+# Overview
+
+Calibroso is a premium static restaurant website concept built for modern Italian restaurants that want to deliver an unforgettable online experience.
+
+Inspired by luxury restaurants throughout Milan, Florence, and Zurich, the website combines cinematic imagery, elegant typography, refined animations, premium menu presentation, and immersive interactions into a responsive website that feels like a high-end dining experience.
+
+The project was created as a flagship portfolio project for **Picart Web**, showcasing advanced frontend development, UI/UX design, animation, branding, and responsive layouts without relying on frameworks.
+
+---
+
+# Highlights
+
+* Cinematic fullscreen hero
+* Luxury Italian visual identity
+* Dark editorial design
+* Premium typography
+* Animated scroll storytelling
+* Responsive mobile-first experience
+* Interactive food menu
+* Searchable menu explorer
+* Category filters
+* Item detail popups
+* Real CHF pricing
+* Reservation request form
+* Private events showcase
+* Wine collection section
+* Google Maps integration
+* Sticky glass navigation
+* Premium footer
+* SVG favicon
+* Apple touch icon
+* Performance optimized
+* Apache deployment ready
+
+---
+
+# Restaurant Experience
+
+### Fine Dining
+
+Experience handcrafted Italian cuisine served in an elegant atmosphere inspired by Northern Italy.
+
+### Wine Collection
+
+Explore carefully selected wines, champagne, signature cocktails, and premium spirits.
+
+### Private Events
+
+Host unforgettable evenings including:
+
+* Live Violin Nights
+* Wine Tastings
+* Romantic Dinners
+* Corporate Events
+* Birthday Celebrations
+* Private Dining
+
+### Reservation
+
+Guests can request reservations through an elegant booking section with a premium user experience.
+
+---
+
+# Menu Categories
+
+🍽 Antipasti
+
+🍝 Pasta
+
+🍕
+
+Pizza
+
+🥩 Main Courses
+
+🍰 Desserts
+
+🍷 Red Wines
+
+🥂 White Wines
+
+🌸 Rosé Wines
+
+🍾 Champagne & Sparkling
+
+🍸 Cocktails
+
+🥃 Spirits
+
+🥤 Soft Drinks
+
+☕
+
+Coffee
+
+🍺 Beer
+
+Each item includes:
+
+* Realistic Swiss pricing
+* Premium photography
+* Short description
+* Chef recommendations
+* Interactive detail modal
+
+---
+
+# Features
+
+### User Experience
+
+* Fullscreen cinematic hero
+* Smooth scrolling
+* Glassmorphism navigation
+* Floating visual elements
+* Scroll progress indicator
+* Luxury typography
+* Sticky navigation
+* Premium hover animations
+* Interactive modals
+* Animated buttons
+* Scroll reveal effects
+* Mobile optimized layout
+
+### Menu System
+
+* Compact menu explorer
+* Search bar
+* Category filtering
+* Product cards
+* Item popups
+* Chef recommendation badges
+* CHF pricing
+* Responsive layout
+
+### Events
+
+* Elegant event cards
+* Luxury dining experiences
+* Reservation CTA
+* Hover interactions
+* Premium imagery
+
+### Contact
+
+* Reservation form
+* Google Maps
+* Opening hours
+* Contact information
+* Restaurant location
+
+---
+
+# Tech Stack
+
+* HTML5
+* CSS3
+* Vanilla JavaScript
+* Font Awesome
+* Google Fonts
+* Apache (.htaccess)
+* Static deployment
+* Mobile-first responsive design
+
+No frontend framework.
+
+No build tools.
+
+No backend required.
+
+---
+
+# Folder Structure
 
 ```text
 .
-|-- assets/
-|   `-- favicon.svg
-|-- css/
-|   `-- style.css
-|-- js/
-|   `-- script.js
-|-- .gitignore
-|-- .htaccess
-|-- DEPLOYMENT.md
-|-- LICENSE
-|-- README.md
-|-- index.html
-`-- picartwebzi.png
+├── assets/
+│   ├── favicon.svg
+│   ├── images/
+│   └── icons/
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── .htaccess
+├── DEPLOYMENT.md
+├── LICENSE
+├── README.md
+├── index.html
+├── preview.png
+└── picartwebzi.png
 ```
 
-## Run Locally
+---
 
-Open `index.html` directly in a browser, or run a local static server from the project folder.
+# Local Development
+
+Clone the repository
 
 ```bash
-npx serve .
+git clone https://github.com/PicartWeb/calibroso.git
 ```
+
+Enter the project
+
+```bash
+cd calibroso
+```
+
+Run using a local server
 
 ```bash
 php -S localhost:8000
 ```
 
-Then open `http://localhost:8000`.
+or
 
-## Deployment
+```bash
+npx serve .
+```
 
-The site is ready for static deployment in a subfolder such as:
+Open
 
-```text
+```
+http://localhost:8000
+```
+
+---
+
+# Deployment
+
+Ready for deployment on:
+
+* Hostinger
+* GitHub Pages
+* Netlify
+* Vercel
+* Apache
+* Nginx
+
+Production URL
+
+```
 https://picartweb.com/calibroso/
 ```
 
-Upload the project contents into the `calibroso` folder on the server. Keep paths relative, for example `css/style.css`, `js/script.js`, and `assets/favicon.svg`.
+The included `.htaccess` provides:
 
-The included `.htaccess` sets the default index file, disables directory listing, enables compression and browser caching, and adds basic security headers without blocking external CDN fonts, icons, maps, or images.
+* Compression
+* Browser caching
+* Clean security headers
+* Static deployment optimization
+* Shared-hosting compatibility
 
-## Customization
+---
 
-- Edit page structure in `index.html`.
-- Edit menu items, prices, event cards, and modal behavior in `js/script.js`.
-- Edit colors, typography, spacing, and responsive rules in `css/style.css`.
-- Replace remote Unsplash image URLs with optimized local assets if a fully self-hosted version is needed.
-- Keep `picartwebzi.png` in the root folder for the Picart Web footer credit.
+# Screenshots
 
-## Author
+Place screenshots inside a `github/` folder.
 
-Website by Picart Web  
-Portfolio: https://picartweb.com/projects
+| Screenshot      | Description        |
+| --------------- | ------------------ |
+| preview.png     | Repository preview |
+| hero.png        | Hero section       |
+| menu.png        | Interactive menu   |
+| events.png      | Events section     |
+| reservation.png | Reservation form   |
+| mobile.png      | Mobile layout      |
 
-## License
+---
 
-This project uses the Picart Web Non-Commercial License. See [LICENSE](LICENSE).
+# Showcase Projects
+
+| Project               | Status         |
+| --------------------- | -------------- |
+| Calibroso             | ✔ Complete     |
+| Another Coffee        | ✔ Complete     |
+| Helvetia Construction | ✔ Complete     |
+| Hotel Website         | Coming Soon    |
+| Travel Agency         | Coming Soon    |
+| Picart OS             | In Development |
+| Lynx                  | In Development |
+
+---
+
+# Performance
+
+Optimized for:
+
+* Lighthouse
+* Desktop
+* Mobile
+* Tablet
+* Responsive layouts
+* Smooth animations
+* Lazy loading
+* Reduced motion accessibility
+* Fast loading
+
+---
+
+# Hire Picart Web
+
+Picart Web designs premium digital experiences for businesses that want to stand out.
+
+Services include:
+
+* Restaurant Websites
+* Hotel Websites
+* Luxury Brand Websites
+* Company Websites
+* Booking Systems
+* Portfolio Websites
+* SaaS Platforms
+* Business Dashboards
+* Custom Web Applications
+
+### Website
+
+https://picartweb.com
+
+### Portfolio
+
+https://picartweb.com/projects
+
+### GitHub
+
+https://github.com/PicartWeb
+
+### Contact
+
+[info@picartweb.com](mailto:info@picartweb.com)
+
+---
+
+# License
+
+This repository is distributed under the **Picart Web Portfolio License**.
+
+You may:
+
+* View the source
+* Learn from the code
+* Fork for educational purposes
+
+Commercial use, resale, redistribution, rebranding, template marketplaces, and removal of credits are not permitted.
+
+---
+
+<div align="center">
+
+### Crafted with passion by Picart Web
+
+**Premium Web Experiences**
+
+https://picartweb.com
+
+</div>
